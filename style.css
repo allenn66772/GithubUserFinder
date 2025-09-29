@@ -1,3 +1,7 @@
 #body{
     background-image: url("https://www.bleepstatic.com/content/hl-images/2022/04/08/GitHub__headpic.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; 
+
 }
